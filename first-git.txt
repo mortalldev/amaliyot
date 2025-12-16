@@ -17,3 +17,4 @@ git status = git ga joylangan fayllarni holatini ko'rish
 git branch -M branch = git uchun branch nomini o'zgartirish
 git remote add origin url = git faylni github bilan ulash
 git push -u origin branch = git faylni githubga yuborish
+git clone url = github dan o'zimizga ko'chirib olish
