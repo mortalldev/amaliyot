@@ -12,4 +12,8 @@ ls = terminalda qanday fayllar mavjudligi
 clear = terminalni tozalash uchun
 code . = vscode da faylni ochish
 git init = faylni git faylga ulash
-git status
+git add = git faylga o'zimizdagi fayl yoki barcha fayllarni qo'shish
+git status = git ga joylangan fayllarni holatini ko'rish
+git branch -M branch = git uchun branch nomini o'zgartirish
+git remote add origin url = git faylni github bilan ulash
+git push -u origin branch = git faylni githubga yuborish
