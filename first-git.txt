@@ -1,0 +1,15 @@
+Muhim terminal komandalar
+
+github uchun global config
+git config --global user.name “github username”
+git config --global user.email “github email”
+
+dastur -v = dastur versiyasini aniqlash uchun
+
+cd fayl = terminalda ana shu faylga kirish uchun
+cd .. = terminaldan ortga qaytish
+ls = terminalda qanday fayllar mavjudligi
+clear = terminalni tozalash uchun
+code . = vscode da faylni ochish
+git init = faylni git faylga ulash
+git status
